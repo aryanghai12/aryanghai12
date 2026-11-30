@@ -26,13 +26,13 @@ security tooling.
 ┌─ aryanghai12@github ────────────────────────────────────────────┐
 │                                                                 │
 │   active           3 years, 3 months, since August 2023         │
-│   repositories     34 public  ·  14 authored  ·  20 forks       │
-│   commits          590                                          │
-│   pull requests    78 opened  ·  54 merged                      │
+│   repositories     33 public  ·  13 authored  ·  20 forks       │
+│   commits          573                                          │
+│   pull requests    76 opened  ·  52 merged                      │
 │   upstream         34 merged across 7 external repositories     │
-│   lines shipped    +129,934  /  -11,283  across 1,328 files     │
+│   lines shipped    +116,363  /  -9,790  across 1,257 files      │
 │   issues           29 filed                                     │
-│   languages        TypeScript 45%  ·  Python 26%  ·  Rust 22%   │
+│   languages        TypeScript 42%  ·  Python 28%  ·  Rust 23%   │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -149,6 +149,6 @@ Windows `securityContext` compliance rules to **regolibrary**.
 
 <br><br>
 
-<sub><!--STAMP-->last synced 29 Nov 2026<!--/STAMP--> &nbsp;·&nbsp; open to Software Engineering internships</sub>
+<sub><!--STAMP-->last synced 30 Nov 2026<!--/STAMP--> &nbsp;·&nbsp; open to Software Engineering internships</sub>
 
 </div>
