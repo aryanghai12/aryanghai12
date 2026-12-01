@@ -27,8 +27,8 @@ security tooling.
 │                                                                 │
 │   active           3 years, 3 months, since August 2023         │
 │   repositories     33 public  ·  13 authored  ·  20 forks       │
-│   commits          573                                          │
-│   pull requests    76 opened  ·  52 merged                      │
+│   commits          574                                          │
+│   pull requests    77 opened  ·  52 merged                      │
 │   upstream         34 merged across 7 external repositories     │
 │   lines shipped    +116,363  /  -9,790  across 1,257 files      │
 │   issues           29 filed                                     │
@@ -149,6 +149,6 @@ Windows `securityContext` compliance rules to **regolibrary**.
 
 <br><br>
 
-<sub><!--STAMP-->last synced 30 Nov 2026<!--/STAMP--> &nbsp;·&nbsp; open to Software Engineering internships</sub>
+<sub><!--STAMP-->last synced 01 Dec 2026<!--/STAMP--> &nbsp;·&nbsp; open to Software Engineering internships</sub>
 
 </div>
