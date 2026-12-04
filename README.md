@@ -27,12 +27,12 @@ security tooling.
 │                                                                 │
 │   active           3 years, 3 months, since August 2023         │
 │   repositories     33 public  ·  13 authored  ·  20 forks       │
-│   commits          579                                          │
+│   commits          581                                          │
 │   pull requests    77 opened  ·  53 merged                      │
 │   upstream         34 merged across 7 external repositories     │
 │   lines shipped    +117,520  /  -10,004  across 1,275 files     │
 │   issues           29 filed                                     │
-│   languages        TypeScript 42%  ·  Python 28%  ·  Rust 23%   │
+│   languages        TypeScript 42%  ·  Python 29%  ·  Rust 23%   │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -149,6 +149,6 @@ Windows `securityContext` compliance rules to **regolibrary**.
 
 <br><br>
 
-<sub><!--STAMP-->last synced 03 Dec 2026<!--/STAMP--> &nbsp;·&nbsp; open to Software Engineering internships</sub>
+<sub><!--STAMP-->last synced 04 Dec 2026<!--/STAMP--> &nbsp;·&nbsp; open to Software Engineering internships</sub>
 
 </div>
